@@ -1,25 +1,46 @@
 # VelaBet
 
-An original, mobile-first sportsbook-style interface and crash-game prototype.
+**VelaBet — Play the moment.** A responsive, installable web prototype featuring an original crash-style mini-game called **Vela Flight**, a sample sportsbook interface and a local demo activity ledger.
 
-## Current build
-- Original Vela Flight crash-game demo with animated multiplier, two virtual-credit bet slots, manual cash-out and auto cash-out.
-- Fictional sports fixtures with sample odds.
-- Game lobby and local demo activity ledger.
-- Responsive desktop/mobile layout and installable PWA foundation.
-- Age-gate notice and responsible-play messaging.
+## What is included
 
-## Run locally
-Open `index.html` in a browser, or serve this folder with any static web server. For PWA installation and offline caching, use HTTPS (GitHub Pages works).
+- **Vela Flight:** animated flight path, real-time multiplier, countdown, two virtual-credit bet slots, manual cash-out and auto cash-out.
+- **Sports arena:** fictional sample fixtures, selectable sample odds, multi-selection demo slip and estimated return calculator.
+- **Game lounge:** game catalogue with Vela Flight and sports navigation plus clearly marked concept previews.
+- **Activity:** local virtual-credit activity log and reset control.
+- **Admin preview:** local-only game availability toggles and simulated round controls at `admin.html`.
+- **Mobile-first interface:** responsive navigation, PWA manifest, app icon and service-worker caching.
+- **Age notice and responsible-play messaging.**
 
-## Publish with GitHub Pages
-1. Open **Settings → Pages** in this repository.
-2. Under **Build and deployment**, select **Deploy from a branch**.
-3. Select branch **main** and folder **/ (root)**, then Save.
-4. Wait for GitHub Pages to publish the site.
+## Run the prototype
 
-## Legal and safety boundary
-This repository is a demonstration only. All balances, odds, fixtures and game outcomes are simulated; virtual credits have no cash value. There are no payment integrations, deposits, withdrawals, cash prizes or real-money wagering. This prototype does not establish that the operator or any game is licensed. Do not enable real-money functionality unless South African legal counsel and the relevant provincial gambling regulator confirm the required licence, game classification, approvals and operating permissions in writing.
+Open `index.html` in a browser, or serve this folder with a static web server. For service-worker caching and PWA installation, use HTTPS or localhost.
+
+## Publish on GitHub Pages
+
+This repository includes a GitHub Actions workflow at `.github/workflows/pages.yml`.
+
+1. Open the repository **Settings → Pages**.
+2. Set the build and deployment source to **GitHub Actions**.
+3. Check the **Actions** tab and wait for the Pages workflow to finish successfully.
+4. Open the published URL shown by the workflow deployment.
+
+The expected project URL for this repository is `https://ntsakoerol5-hue.github.io/Velbet/`, once GitHub Pages has been enabled and deployment succeeds.
+
+## Important: demo-only boundary
+
+This is a front-end prototype, not a live bookmaker or licensed gambling operation.
+
+- All fixtures, odds, rounds, balances and results are simulated.
+- Virtual credits have no cash value.
+- There are no deposits, withdrawals, payment processing, cash prizes or real-money wagers.
+- There is no player login, connected production database or secured production admin console.
+- The admin page is a public local preview and must not be used to manage real users or funds.
+- The demo activity and wallet are stored in page memory and reset when the page is refreshed.
+- A sports demo slip is recorded as open for interface testing; it is not settled against live events.
+
+Do not add real-money functionality unless qualified South African legal counsel and the relevant provincial gambling regulator have confirmed the required licence, game classification, approvals and operating permissions in writing. Technical development does not itself provide legal permission to operate.
 
 ## Technology
-Vanilla HTML, CSS and JavaScript. PWA manifest and service worker included. No build step required.
+
+Vanilla HTML, CSS and JavaScript. No build step or framework required. PWA manifest and service worker included.
