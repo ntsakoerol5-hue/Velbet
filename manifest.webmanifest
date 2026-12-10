@@ -1,0 +1,19 @@
+{
+  "name": "VelaBet — Play the Moment",
+  "short_name": "VelaBet",
+  "description": "Original crash game and sportsbook interface demo. Virtual credits only.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#07111d",
+  "theme_color": "#07111d",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
